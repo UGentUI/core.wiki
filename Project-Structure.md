@@ -69,6 +69,10 @@ The UGentUI Core project is organized to ensure clarity and maintainability. Bel
 
    A high-level overview of the project, intended for users of the library. This file complements the more detailed developer wiki.
 
+- `index.html`
+
+  The entry point for the Vite Development server. Run `npm run dev` to preview components outside Storybook (Optional)
+  
 ## Important Notes
 
 - **Git and GitHub Files**
