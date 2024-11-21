@@ -1,5 +1,5 @@
 ## Introduction
-Welcome to the UGentUI Core component library! This project is part of the UGent Design System and serves as a collection of accessible, reusable, and customizable web components. The library is designed to simplify the development of UGent applications by providing standardized components that ensure consistency and improve the overall user experience.
+Welcome to the UGentUI Core component library! This project is part of the UGent UI Design System and serves as a collection of accessible, reusable, and customizable web components. The library is designed to simplify the development of UGent applications by providing standardized components that ensure consistency and improve the overall user experience.
 
 ### Purpose of the Project
 
@@ -37,9 +37,9 @@ It is not intended for end-users of the library or application developers using 
    npm install
    ```
 
-3. Run storybook
+3. **Run storybook**
 
    ```
    npm run storybook
    ```
-   This will launch the project, allowing you to explore components visually and develop and test components in real-time
+   This will launch the project, allowing you to explore components visually and develop and test components in real-time.
