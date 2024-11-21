@@ -22,7 +22,7 @@ The UGentUI Core project is organized to ensure clarity and maintainability. Bel
    ```
    stories/
    └── components/
-       └── ug-button.stories.ts // Story for UGent button component
+       └── ug-button.stories.ts // Story for UGent UI button component
    ``` 
 
 - `dist/`
@@ -32,8 +32,7 @@ The UGentUI Core project is organized to ensure clarity and maintainability. Bel
 
 - `storybook-static/`
 
-   Contains the static build of Storybook, which is included in the repository to provide a live preview of the components via GitHub Pages 
-   and should not be modified manually.
+   Contains the static build of Storybook, which is included in the repository to provide a live preview of the components via [Github Pages](https://ugentui.github.io/core/) and should not be modified manually.
 
 - `.storybook/`
 
@@ -78,6 +77,6 @@ The UGentUI Core project is organized to ensure clarity and maintainability. Bel
 
 - **Build Outputs**
    - The `dist/` folder should not be committed to the repository. Instead, use `npm publish` to distribute the library.
-   - The `storybook-static/` folder is included in the repository because it is published to GitHub Pages, providing a live preview of the 
+   - The `storybook-static/` folder is included in the repository because it is published to [Github Pages](https://ugentui.github.io/core/), providing a live preview of the 
      components.
     
