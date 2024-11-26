@@ -28,7 +28,7 @@ It is not intended for end-users of the library or application developers using 
 
    ```
    git clone https://github.com/UGentUI/core.git
-   cd ugentui-core
+   cd core
    ```
 
 2. **Install Dependencies**. Ensure you have Node.js installed.
