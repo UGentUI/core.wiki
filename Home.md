@@ -31,7 +31,7 @@ It is not intended for end-users of the library or application developers using 
 1. **Clone the Repository**
 
    ```
-   git clone https://github.com/UGent UI/core.git
+   git clone https://github.com/UGentUI/core.git
    cd core
    ```
 
